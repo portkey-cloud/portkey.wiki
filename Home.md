@@ -1,7 +1,3 @@
-# TODO
+Notes for portkey
 
-Items to handle in no specific order:
-
-* Dynamic resource and code loading
-  * Class/forName
-  * ClassLoader/Class getResource 
+[TODO](https://github.com/cgrand/portkey/wiki/TODO)
